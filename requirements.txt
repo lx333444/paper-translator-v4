@@ -1,0 +1,5 @@
+# 可选依赖（缺任一项均可运行，脚本会自动退化到 pdftotext/pdftoppm/tesseract）
+pdfplumber>=0.10     # 首选：词级几何 + 字号 + 表格网格
+PyMuPDF>=1.23        # 次选：词级几何 / 渲染扫描页
+pytesseract>=0.3     # OCR 封装（需系统装有 tesseract 或平台 ocr-tool）
+Pillow>=9.0          # OCR 图像预处理（可选）
